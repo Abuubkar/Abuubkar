@@ -8,6 +8,7 @@
 <p align="center">
 <a href="https://abuubkar.github.io"><b>Portfolio</b></a> ·
 <a href="https://linkedin.com/in/abubakar-khawaja-008483183"><b>LinkedIn</b></a> ·
+<a href="https://www.toptal.com/developers/resume/abubakar-khawaja1#xnGDYV"><b>Toptal</b></a> ·
 <a href="mailto:abubakar-dev@hotmail.com"><b>abubakar-dev@hotmail.com</b></a>
 </p>
 
